@@ -1,0 +1,3 @@
+[submodule "third_party/shared-proto"]
+	path = third_party/shared-proto
+	url = /mnt/c/Users/TAKUMI/develop/openrag+r/OpenRAG-R/shared-proto
